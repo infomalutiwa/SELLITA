@@ -168,7 +168,6 @@ function Showcase() {
 }
 
 const WORK: [string, string][] = [
-  ['Dachbad mit bodengleicher Dusche', ''],
   ['Dachbad in Terrazzo und Messing', ''],
   ['Dusche mit Holzoptik-Fliesen und Nische', ''],
   ['Walk-in-Dusche in Marmoroptik', ''],
@@ -200,9 +199,9 @@ function Work() {
       </div>
       <ul className="mt-12 grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4" data-in>
         {WORK.map(([t], k) => (
-          <li key={k} className={k === 0 ? 'col-span-2 row-span-2' : ''}>
+          <li key={k} className={k === 0 ? 'col-span-2 row-span-2' : k === WORK.length - 1 ? 'col-span-2' : ''}>
             <button onClick={() => setOpen(k)} className="work group relative block h-full w-full overflow-hidden bg-tile text-left" aria-label={`${t} vergrößern`}>
-              <img src={`img/arbeiten/${k + 1}.webp`} alt={t} loading="lazy" className={`h-full w-full object-cover ${k === 0 ? 'aspect-[4/3] lg:aspect-auto' : 'aspect-[3/4]'}`} />
+              <img src={`img/arbeiten/${k + 1}.webp`} alt={t} loading="lazy" className={`h-full w-full object-cover ${k === 0 || k === WORK.length - 1 ? 'aspect-[4/3] lg:aspect-auto' : 'aspect-[3/4]'}`} />
               <span className="absolute inset-x-0 bottom-0 bg-ink/85 px-4 py-3 text-sm font-semibold text-white">{t}</span>
             </button>
           </li>
