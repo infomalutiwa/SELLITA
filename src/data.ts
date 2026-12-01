@@ -6,7 +6,7 @@ export const FIRMA = {
   tel: 'tel:+491783014260',
   wa: 'https://wa.me/491783014260',
   mail: 'selita.service@web.de',
-  tax: 'Steuernummer: [wird nachgereicht / beim Finanzamt Böblingen]',
+  tax: '', // z. B. 'USt-IdNr.: DE…' – nur wenn vorhanden, dann erscheint es im Impressum
 }
 
 export const MAPS = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Rohrweg 20, 71116 Gärtringen')
