@@ -2,7 +2,7 @@ name: Deploy sellita.de
 
 on:
   push:
-    branches: [main, ccr-a8c49dbb-x1uotz]
+    branches: [main] # nur main geht live
   workflow_dispatch:
 
 concurrency: deploy

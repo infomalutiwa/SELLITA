@@ -19,5 +19,5 @@ npm run build    # tsc + Produktionsbuild nach dist/
   Der Werbefilm mit Texten entsteht mit `python3 video-src/build_film.py`.
 - Kontakt: Formular → `public/send.php` (Mail an den Betrieb, nur von der eigenen Seite, 1 Anfrage/30 s je IP); daneben Telefon, WhatsApp, `mailto:` und „Text kopieren“.
 - Impressum (`src/ui/LegalModal.tsx`, Firmendaten in `src/data.ts`): Inhaber und Handwerkskammer fehlen noch.
-- Hosting: ALL-INKL, Deploy per GitHub Action (`.github/workflows/deploy.yml`) bei Push auf `ccr-a8c49dbb-x1uotz` (Live-Branch) oder `main`. Firebase (`sellita.web.app`) ist alt.
+- Hosting: ALL-INKL, Deploy per GitHub Action (`.github/workflows/deploy.yml`) bei Push auf `main`. Firebase (`sellita.web.app`) ist alt.
 - SEO: `index.html` (canonical, Open Graph, JSON-LD), `public/robots.txt`, `public/sitemap.xml`, Teilen-Bild `public/og.jpg`.
